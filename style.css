@@ -1,0 +1,11 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  background: radial-gradient(circle at center, #111 0%, #000 60%, #000 100%);
+}
