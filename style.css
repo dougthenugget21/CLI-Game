@@ -7,5 +7,5 @@ html, body {
 
 #gameCanvas {
   display: block;
-  background: radial-gradient(circle at center, #111 0%, #000 60%, #000 100%);
+  background: #000 100%;
 }
